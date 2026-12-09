@@ -2,12 +2,26 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>AppStore</title>
-  <link rel="stylesheet" href="style.css">
+  <title>AppStore - Home</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <h1>AppStore Official</h1>
-  <nav><a href="index.html">Home</a> | <a href="apps.html">Apps</a></nav>
-  <p>Welcome to our AppStore.</p>
+  <header>
+    <h1>AppStore Official</h1>
+    <nav>
+      <a href="index.html">Home</a> |
+      <a href="product.html">Products</a> |
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <p>Welcome to our AppStore. Browse featured apps and reach out anytime.</p>
+    <button type="button" onclick="handleAction('Home status checked')">Check Status</button>
+    <p id="status-message"></p>
+  </main>
+  <footer>
+    <p>AppStore Lab Project</p>
+  </footer>
+  <script src="js/script.js"></script>
 </body>
 </html>

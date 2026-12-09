@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AppStore - Contact</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Contact Us</h1>
+    <nav>
+      <a href="index.html">Home</a> |
+      <a href="product.html">Products</a> |
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <p>Email: support@appstore-lab.example</p>
+    <form onsubmit="handleAction('Contact form submitted'); return false;">
+      <label for="name">Name:</label>
+      <input id="name" type="text" required>
+      <button type="submit">Send</button>
+    </form>
+    <p id="status-message"></p>
+  </main>
+  <footer>
+    <p>AppStore Lab Project</p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
